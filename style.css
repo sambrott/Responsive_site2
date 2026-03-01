@@ -1,0 +1,155 @@
+@font-face {
+  font-family: "Noka";
+  src: url("./NokaTrial-Medium-BF63bccdebda4ed.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 60px;
+  font-family: "Noka", sans-serif;
+  background-color: orange;
+  color: #E1AD01;
+}
+
+h1 {
+  margin: 0 0 18px 0;
+  font-size: 56px;
+  font-family: "Noka", sans-serif;
+  color: #E1AD01;
+}
+
+h2 {
+  margin: 0 0 14px 0;
+  font-size: 34px;
+  font-family: "Noka", sans-serif;
+  color: #E1AD01;
+}
+
+p {
+  margin: 0 0 14px 0;
+  font-size: 20px;
+  line-height: 1.8;
+  font-family: "Noka", sans-serif;
+  color: #E1AD01;
+}
+
+@media screen and (max-width: 1024px) {
+  body {
+    padding: 40px;
+    background-color: orange;
+  }
+
+  h1 {
+    font-size: 42px;
+    color: #E1AD01;
+  }
+
+  h2 {
+    font-size: 28px;
+    color: #E1AD01;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #E1AD01;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 30px;
+    background-color: orange;
+  }
+
+  h1 {
+    font-size: 36px;
+    color: #E1AD01;
+  }
+
+  h2 {
+    font-size: 24px;
+    color: #E1AD01;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #E1AD01;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    padding: 20px;
+    background-color: orange;
+  }
+
+  h1 {
+    font-size: 30px;
+    color: #E1AD01;
+  }
+
+  h2 {
+    font-size: 20px;
+    color: #E1AD01;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #E1AD01;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    padding: 15px;
+    background-color: orange;
+  }
+
+  h1 {
+    font-size: 26px;
+    color: #E1AD01;
+  }
+
+  h2 {
+    font-size: 18px;
+    color: #E1AD01;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #E1AD01;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  body {
+    padding: 10px;
+    background-color: orange;
+  }
+
+  h1 {
+    font-size: 22px;
+    color: #E1AD01;
+  }
+
+  h2 {
+    font-size: 16px;
+    color: #E1AD01;
+  }
+
+  p {
+    font-size: 13px;
+    line-height: 1.3;
+    color: #E1AD01;
+  }
+}
